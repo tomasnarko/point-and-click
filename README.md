@@ -17,4 +17,4 @@ You must explore the world, find items, and fight enemies to beat the game.
 
 **Heimildir**
 
-**Strúktur**
+**Strúktúr**

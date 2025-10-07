@@ -1,7 +1,7 @@
-# point-and-click
+# Zombie Game
 Reginn Valur / FORR3FV05EU / Upplýsingatækniskólinn
 
-Point and Click adventure game where the player explores and interacts with a fallen world using hand gesture tracking and a 3D dice mechanic.
+Zombie Game is a "point-and-click" adventure game where player explores and interacts with a post-apocalyptic zombie world; using hand gesture tracking and a 3D dice mechanic.
 
 **Leiðbeningar**
 1. Left 👈 and Right 👉 point to move.

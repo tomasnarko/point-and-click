@@ -12,6 +12,6 @@ Finger Paint er einfalt listaforrit sem fylgist með höndum þínum og fingrum 
  Safn  | Notkun |
 | ------------- | ------------- |
 | MediaPipe  | Handapatsstjórnun  |
-| Anime.js  | Viðbótar hreyfimyndir.  |
+| Anime.js  | Viðbótar kvikun  |
 
 ### Útkoman

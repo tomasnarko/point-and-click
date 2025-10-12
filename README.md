@@ -1,4 +1,4 @@
-# Finger Paint
+# [Finger Paint](https://tomasnarko.github.io/canvas)
 Reginn Valur / FORR3FV05EU / Upplýsingatækniskólinn
 
 Finger Paint er einfalt listaforrit sem fylgist með höndum þínum og fingrum til að teikna.

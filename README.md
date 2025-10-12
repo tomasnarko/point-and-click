@@ -7,6 +7,8 @@ Finger Paint er einfalt teikniforrit sem fylgist með höndum þínum og fingrum
 Þegar þú hefur virkjað myndavélina geturðu einfaldlega fært höndina inn í rammann til að byrja að teikna og notað hvaða fingur sem er. Í hliðarstikunni vinstra megin geturðu valið úr nokkrum litum og skipt á milli teikningar og stroka með því að ýta á ✏️/🩹 hnappinn. Þú getur líka ýtt á 🗑️ hnappinn til að hreinsa teikninguna.
 
 ### Myndir
+https://github.com/user-attachments/assets/086d907a-997c-4b02-a3fa-5871731256d6
+
 
 ### Heimildir
  Safn  | Notkun |
